@@ -185,6 +185,22 @@ header h1 {
   display: block;
 }
 
+#langToggle {
+  margin-top: 10px;
+  padding: 6px 14px;
+  background: #a8772a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+#langToggle:hover {
+  background: #8c6521;
+}
+
+
 #openMenuBtn {
   margin-top: 20px;
   padding: 10px 20px;
